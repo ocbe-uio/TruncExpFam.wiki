@@ -26,3 +26,7 @@ After your fork is updated, go to its homepage and there should be a button for 
 The sample workflow above is based on [GitFlow](https://nvie.com/posts/a-successful-git-branching-model/), a workflow model for Git which is well-worth a read!
 
 To make the process faster, we recommend using [GitHub CLI](https://github.com/cli/cli) to fork and create Pull Requests straight from the command line.
+
+# Contributing with ideas and comments
+
+All contributions to the package are welcome! Please open an issue by clicking [here](https://github.com/ocbe-uio/TruncExpFam/issues/new) and describe the bug you found, an idea you had... any observation that you think might improve the package.
