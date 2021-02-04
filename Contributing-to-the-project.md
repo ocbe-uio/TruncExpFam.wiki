@@ -1,8 +1,10 @@
-In order to contribute to TruncExpFam, please create a fork of this repository (instructions [here](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo)).
+# Using Git to contribute code
 
-Once you're setup, you can follow the suggested workflow below to merge your contribution to the main repository.
+In order to contribute code to TruncExpFam, please create a fork of this repository (instructions [here](https://docs.github.com/en/github/getting-started-with-github/fork-a-repo)).
 
-# Sample workflow
+Once you're setup (i.e., you have cloned your fork to you working computer), you can follow the suggested workflow below to merge your contribution to the main repository.
+
+## Sample Git workflow
 
 Here's a suggestion of a workflow between your local terminal and your fork.
 
@@ -19,7 +21,7 @@ You can often use `git status` and `git log` in between those commands to make s
 
 After your fork is updated, go to its homepage and there should be a button for issuing a pull request.
 
-# References
+## References
 
 The sample workflow above is based on [GitFlow](https://nvie.com/posts/a-successful-git-branching-model/), a workflow model for Git which is well-worth a read!
 
